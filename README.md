@@ -1,37 +1,28 @@
-# Hi there, I'm Kleda! 
+# Hi there, I'm Kleda! 👋
 
-<!--
-**kledagashi/kledagashi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a **Software & Network Engineer** working across networking, infrastructure, cloud, and DevOps. I keep packets moving and restart MikroTik routers so users don't have to >_<
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫  
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## A Little About Me ;)
-I’m a **Junior Network Engineer** focused on networking, infrastructure, cloud technologies, DevOps, and technical support. I keep packets moving and restart MikroTik routers so users don't have to >_< 
+- 💼 Software & Network Engineer at **AlbiSmart GmbH** & **Normann Engineering**
+- 🛠️ Experienced in networking, server administration, monitoring, and troubleshooting
+- 🌱 Currently expanding my knowledge in cloud, DevOps, automation, and cybersecurity
+- 🎯 Interested in building reliable, secure, and scalable IT infrastructure
 
-    Junior Network Engineer at AlbiSmart GmbH & Normann Engineering 
-    Experienced in networking, server administration, monitoring, and troubleshooting 
-    Currently expanding my knowledge in Cloud, DevOps, automation, and cybersecurity 
-    Interested in building reliable, secure, and scalable IT infrastructure
-    
 ## Technologies & Tools
 
-`Networking` `Linux` `VMware ESXi` `Cloud Computing` `AWS` `Docker` `Kubernetes` `Terraform` `Jenkins` `Git` `SQL` `PHP` `JavaScript`
+**Networking & Infrastructure:** `MikroTik` `Linux` `VMware ESXi`
 
-## Currently Woking On 
-    Improving my networking and troubleshooting skills
-    Learning more about Cloud and DevOps
-    Working with MikroTik, Linux servers, VMware ESXi. 
+**Cloud & DevOps:** `AWS` `Docker` `Kubernetes` `Terraform` `Jenkins` `Git`
 
-## Let's Connect:
-[LinkedIn](https://www.linkedin.com/in/kleda-gashi-b3145a22a/) 
-<br>
-[Email](mailto:kledagashi1@gmail.com)
+**Development:** `PHP` `JavaScript` `SQL`
+
+## Currently Working On
+
+- Sharpening my networking and troubleshooting skills
+- Automating infrastructure tasks with cloud and DevOps tooling
+- Working with MikroTik, Linux servers, and VMware ESXi
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/kleda-gashi-b3145a22a/) · [Email](mailto:kledagashi1@gmail.com)
