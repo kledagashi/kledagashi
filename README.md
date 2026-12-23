@@ -4,10 +4,10 @@
 
 I'm a **Software & Network Engineer** working across networking, infrastructure, cloud, and DevOps. I keep packets moving and restart MikroTik routers so users don't have to >_<
 
-- 💼 Software & Network Engineer at **AlbiSmart GmbH** & **Normann Engineering**
-- 🛠️ Experienced in networking, server administration, monitoring, and troubleshooting
-- 🌱 Currently expanding my knowledge in cloud, DevOps, automation, and cybersecurity
-- 🎯 Interested in building reliable, secure, and scalable IT infrastructure
+- Software & Network Engineer at **AlbiSmart GmbH** & **Normann Engineering**
+- Experienced in networking, server administration, monitoring, and troubleshooting
+- Currently expanding my knowledge in cloud, DevOps, automation, and cybersecurity
+- Interested in building reliable, secure, and scalable IT infrastructure
 
 ## Technologies & Tools
 
