@@ -1,4 +1,4 @@
-# Hi there, I'm Kleda! 👋
+# Hi there, I'm Kleda :)
 
 ## About Me
 
